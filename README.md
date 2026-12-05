@@ -38,13 +38,13 @@ The project transforms a procedurally generated realistic eye into animated ASCI
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/realistic-ascii-eye.git
+git clone https://github.com/DEMONIO-dev/Realistic-ASCII-Eye.git
 ```
 
 ### 2. Enter the project directory
 
 ```bash
-cd realistic-ascii-eye
+cd Realistic-ASCII-Eye
 ```
 
 ### 3. Install dependencies
